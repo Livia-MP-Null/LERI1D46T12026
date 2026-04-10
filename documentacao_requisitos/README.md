@@ -71,6 +71,21 @@ O SGT sará uma apicação web repreensiva com sincronização em nuvens.
 
 ---
 
+#### RF-Alterar a tarefa para concluido
+
+**Descrição**: O sistema devealterar a tarefa para concluída
+**Prioridade**: média
+**Versão**: 1.0
+**Data**: 2026-04-10
+**Rastreabilidade**: Derivado da necessidade do stakeholder NS-001
+
+**Critérios de aceitação**:
+
+-[] Usuários podem alterar tarefas para não concluidas
+-[]Tarefas podem retornar para não concluídas
+-[]Visualização filtrada por status(concluídas e não-concluidas)
+
+
 ### 3.2 Requisitos não-funcionais
 
 #### RNF-001: Desempenho 
@@ -99,6 +114,7 @@ O SGT sará uma apicação web repreensiva com sincronização em nuvens.
 | Versão | Data | Autor | Modificador |
 |--------|------|-------|-------------|
 | 1.0    | 2026-03-27 | Equipe de análise | Versão inicial do documento |
+|1.1     |2026-04-10  | Equipe de desenvolvimento | Inclusão da RF-003 |
 
 ## 4.2 Rastreabilidade 
 
@@ -112,3 +128,12 @@ graph LR
     RF001 --> TC001["TC-001: Teste de Criação"]
     
 ```
+
+## 5. Aprovação
+
+matríz de Aprovação
+
+| Alteração | Data | Autor | Aprovador |
+| - | - | - | - |
+| 1.0 | 2026-03-07 | Equipe de análise | Stakeholder |
+| 1.1 | 2026-04-10 | Equipe de Desenvolvimento | Equipe de análise |
